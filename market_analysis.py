@@ -1,7 +1,7 @@
 import requests
 from datetime import datetime
-
-API_KEY = "WWUB7NTDZ6AU3PMZ"
+import os
+API_KEY = os.getenv("YOUR_API_KEY")
 SYMBOL = "NIFTY" 
 
 url = f"https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol={SYMBOL}&apikey={API_KEY}"
