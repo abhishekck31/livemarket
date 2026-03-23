@@ -2,7 +2,7 @@ import requests
 from datetime import datetime
 
 API_KEY = "WWUB7NTDZ6AU3PMZ"
-SYMBOL = "AAPL"   # you can change to NIFTY, TSLA, etc.
+SYMBOL = "NIFTY" 
 
 url = f"https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol={SYMBOL}&apikey={API_KEY}"
 
